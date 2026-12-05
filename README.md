@@ -1,36 +1,56 @@
+<!-- profile-intro: developer-console-v5 -->
 <div align="center">
 
-# Charan Sai Amuru
+<sub>● &nbsp; PORTFOLIO.SYS &nbsp; / &nbsp; SOFTWARE ENGINEERING</sub>
 
-### Software Engineer • AI Systems • Distributed Systems • Cloud & Data
+<h1>Hey, I'm Charan. 👋</h1>
 
-Build reliable systems. Turn complex ideas into practical software.
+<strong>Software Engineer · AI Systems · Distributed Systems · Cloud &amp; Data</strong>
 
-<p>
-  <a href="https://aboutcharanamuru.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/charansaiamuru/">
-    <img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/CHARANSAIAMURU?tab=repositories">
-    <img src="https://img.shields.io/badge/All%20Repositories-0f172a?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<p>I like systems that fail gracefully, APIs that explain themselves,<br/>and bugs that reproduce before the demo.</p>
 
-<p>
-  <img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=yellow" />
-  <img src="https://img.shields.io/badge/Go-111827?style=flat-square&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2FC%2B%2B-111827?style=flat-square&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Azure-111827?style=flat-square&logo=microsoftazure&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kubernetes-111827?style=flat-square&logo=kubernetes&logoColor=white" />
-</p>
+<p><a href="https://charansaiamuru.github.io/CHARANSAIAMURU/dev-console/"><strong>▶ Launch my interactive developer console</strong></a> &nbsp; · &nbsp; <a href="https://aboutcharanamuru.netlify.app/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/charansaiamuru/">LinkedIn</a></p>
+<sub>Real code. Synthetic lab data. Occasionally suspicious amounts of coffee.</sub>
 
 </div>
 
----
+```console
+charan@portfolio:~$ whoami
+> engineer who enjoys making complicated systems understandable
+charan@portfolio:~$ status
+> 20 engineering labs | 6 domains | learning_mode=always_on
+charan@portfolio:~$ git blame
+> nice try.
+```
+
+<details>
+<summary><b>⌘ $ help</b> — open the developer menu</summary>
+
+| Command | Result |
+| --- | --- |
+| [`ls projects`](#engineering-portfolio) | Browse all 20 engineering labs |
+| [`cat featured`](#flagship-projects) | Inspect selected applications |
+| [`stack --list`](#toolkit) | Explore languages and tools |
+| [`./run-tests`](https://github.com/CHARANSAIAMURU/distributed-cdc-replication/blob/main/test_project.py) | Inspect an example project test |
+| [`launch`](https://charansaiamuru.github.io/CHARANSAIAMURU/dev-console/) | Open the interactive browser console |
+
+</details>
+
+<details>
+<summary><b>🐛 $ debug --life</b> — a small engineering joke</summary>
+
+```python
+while not solved:
+    reproduce()
+    inspect_logs()
+    fix_one_thing()
+    run_tests()
+# Never deploy a prayer to production.
+```
+
+</details>
+
+<!-- /profile-intro -->
 
 ## About Me
 
