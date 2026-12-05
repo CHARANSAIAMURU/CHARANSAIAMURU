@@ -111,7 +111,65 @@ Local grounded retrieval with citations; Azure integration separated behind adap
 
 </details>
 
-## 03 / Tools & engineering habits
+
+<!-- live-ci-dashboard:start -->
+## 03 / Live engineering checks
+
+20 project-specific GitHub Actions badges, linked to the actual test and demo workflows on `main`. These indicate CI status, not GitHub profile achievements or production certification.
+
+**AI engineering**
+
+| Project | Live workflow |
+| :--- | :--- |
+| [Incident investigation](https://github.com/CHARANSAIAMURU/autonomous-incident-investigation-agent) | [![Incident investigation CI status](https://github.com/CHARANSAIAMURU/autonomous-incident-investigation-agent/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/CHARANSAIAMURU/autonomous-incident-investigation-agent/actions/workflows/ci.yml?query=branch%3Amain) |
+| [Secure RAG](https://github.com/CHARANSAIAMURU/enterprise-secure-rag) | [![Secure RAG CI status](https://github.com/CHARANSAIAMURU/enterprise-secure-rag/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/CHARANSAIAMURU/enterprise-secure-rag/actions/workflows/ci.yml?query=branch%3Amain) |
+| [Inference gateway](https://github.com/CHARANSAIAMURU/multi-tenant-llm-inference-gateway) | [![Inference gateway CI status](https://github.com/CHARANSAIAMURU/multi-tenant-llm-inference-gateway/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/CHARANSAIAMURU/multi-tenant-llm-inference-gateway/actions/workflows/ci.yml?query=branch%3Amain) |
+
+**Data engineering**
+
+| Project | Live workflow |
+| :--- | :--- |
+| [Transaction processing](https://github.com/CHARANSAIAMURU/real-time-transaction-processing) | [![Transaction processing CI status](https://github.com/CHARANSAIAMURU/real-time-transaction-processing/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/CHARANSAIAMURU/real-time-transaction-processing/actions/workflows/ci.yml?query=branch%3Amain) |
+| [CDC replication](https://github.com/CHARANSAIAMURU/distributed-cdc-replication) | [![CDC replication CI status](https://github.com/CHARANSAIAMURU/distributed-cdc-replication/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/CHARANSAIAMURU/distributed-cdc-replication/actions/workflows/ci.yml?query=branch%3Amain) |
+| [Transactional lakehouse](https://github.com/CHARANSAIAMURU/transactional-data-lakehouse) | [![Transactional lakehouse CI status](https://github.com/CHARANSAIAMURU/transactional-data-lakehouse/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/CHARANSAIAMURU/transactional-data-lakehouse/actions/workflows/ci.yml?query=branch%3Amain) |
+
+**Machine learning**
+
+| Project | Live workflow |
+| :--- | :--- |
+| [Fraud detection](https://github.com/CHARANSAIAMURU/real-time-fraud-detection) | [![Fraud detection CI status](https://github.com/CHARANSAIAMURU/real-time-fraud-detection/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/CHARANSAIAMURU/real-time-fraud-detection/actions/workflows/ci.yml?query=branch%3Amain) |
+| [Distributed ML training](https://github.com/CHARANSAIAMURU/distributed-ml-training-platform) | [![Distributed ML training CI status](https://github.com/CHARANSAIAMURU/distributed-ml-training-platform/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/CHARANSAIAMURU/distributed-ml-training-platform/actions/workflows/ci.yml?query=branch%3Amain) |
+| [Recommendations](https://github.com/CHARANSAIAMURU/real-time-recommendation-engine) | [![Recommendations CI status](https://github.com/CHARANSAIAMURU/real-time-recommendation-engine/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/CHARANSAIAMURU/real-time-recommendation-engine/actions/workflows/ci.yml?query=branch%3Amain) |
+
+**DevOps & reliability**
+
+| Project | Live workflow |
+| :--- | :--- |
+| [Self-healing controller](https://github.com/CHARANSAIAMURU/self-healing-kubernetes-platform) | [![Self-healing controller CI status](https://github.com/CHARANSAIAMURU/self-healing-kubernetes-platform/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/CHARANSAIAMURU/self-healing-kubernetes-platform/actions/workflows/ci.yml?query=branch%3Amain) |
+| [Developer platform](https://github.com/CHARANSAIAMURU/internal-developer-platform) | [![Developer platform CI status](https://github.com/CHARANSAIAMURU/internal-developer-platform/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/CHARANSAIAMURU/internal-developer-platform/actions/workflows/ci.yml?query=branch%3Amain) |
+| [Disaster recovery](https://github.com/CHARANSAIAMURU/multi-region-disaster-recovery) | [![Disaster recovery CI status](https://github.com/CHARANSAIAMURU/multi-region-disaster-recovery/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/CHARANSAIAMURU/multi-region-disaster-recovery/actions/workflows/ci.yml?query=branch%3Amain) |
+
+**Embedded systems**
+
+| Project | Live workflow |
+| :--- | :--- |
+| [ECU diagnostics](https://github.com/CHARANSAIAMURU/automotive-ecu-diagnostics) | [![ECU diagnostics CI status](https://github.com/CHARANSAIAMURU/automotive-ecu-diagnostics/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/CHARANSAIAMURU/automotive-ecu-diagnostics/actions/workflows/ci.yml?query=branch%3Amain) |
+| [Secure firmware](https://github.com/CHARANSAIAMURU/secure-firmware-update-platform) | [![Secure firmware CI status](https://github.com/CHARANSAIAMURU/secure-firmware-update-platform/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/CHARANSAIAMURU/secure-firmware-update-platform/actions/workflows/ci.yml?query=branch%3Amain) |
+| [Industrial maintenance](https://github.com/CHARANSAIAMURU/industrial-predictive-maintenance) | [![Industrial maintenance CI status](https://github.com/CHARANSAIAMURU/industrial-predictive-maintenance/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/CHARANSAIAMURU/industrial-predictive-maintenance/actions/workflows/ci.yml?query=branch%3Amain) |
+
+**Integrated systems**
+
+| Project | Live workflow |
+| :--- | :--- |
+| [Automotive fleet](https://github.com/CHARANSAIAMURU/intelligent-automotive-fleet) | [![Automotive fleet CI status](https://github.com/CHARANSAIAMURU/intelligent-automotive-fleet/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/CHARANSAIAMURU/intelligent-automotive-fleet/actions/workflows/ci.yml?query=branch%3Amain) |
+| [Fraud prevention](https://github.com/CHARANSAIAMURU/financial-fraud-prevention-platform) | [![Fraud prevention CI status](https://github.com/CHARANSAIAMURU/financial-fraud-prevention-platform/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/CHARANSAIAMURU/financial-fraud-prevention-platform/actions/workflows/ci.yml?query=branch%3Amain) |
+| [Smart warehouse](https://github.com/CHARANSAIAMURU/autonomous-smart-warehouse) | [![Smart warehouse CI status](https://github.com/CHARANSAIAMURU/autonomous-smart-warehouse/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/CHARANSAIAMURU/autonomous-smart-warehouse/actions/workflows/ci.yml?query=branch%3Amain) |
+| [Healthcare equipment](https://github.com/CHARANSAIAMURU/intelligent-healthcare-equipment) | [![Healthcare equipment CI status](https://github.com/CHARANSAIAMURU/intelligent-healthcare-equipment/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/CHARANSAIAMURU/intelligent-healthcare-equipment/actions/workflows/ci.yml?query=branch%3Amain) |
+| [Cloud management](https://github.com/CHARANSAIAMURU/autonomous-cloud-management) | [![Cloud management CI status](https://github.com/CHARANSAIAMURU/autonomous-cloud-management/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/CHARANSAIAMURU/autonomous-cloud-management/actions/workflows/ci.yml?query=branch%3Amain) |
+
+<!-- live-ci-dashboard:end -->
+
+## 04 / Tools & engineering habits
 
 **Build:** Python · Go · C#/.NET · C · TypeScript · SQL · FastAPI · React · Node.js · Git · Docker
 
