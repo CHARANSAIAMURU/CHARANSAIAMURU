@@ -1,115 +1,149 @@
-<!--
-  PROFILE README — CHARAN SAI AMURU
-  Designed for the public repository: github.com/CHARANSAIAMURU/CHARANSAIAMURU
-  Everything is contained in this one README.md file.
-  GitHub does not allow custom JavaScript, CSS, or WebGL in a profile README.
-  The animated hero and typing line are remote SVG images, while the expandable
-  sections are native GitHub Markdown functionality.
---><div align="center"><img width="100%" alt="Charan Sai Amuru — Software Engineer, AI, Cloud and Full-Stack" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1027,45:5643C8,100:06B6D4&amp;height=245&amp;section=header&amp;text=Charan%20Sai%20Amuru&amp;fontSize=51&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=SOFTWARE%20ENGINEER%20%20%7C%20%20AI%20%2B%20CLOUD%20%20%7C%20%20FULL-STACK&amp;descAlignY=58&amp;descSize=16&amp;animation=fadeIn" /><a href="https://github.com/CHARANSAIAMURU?tab=repositories">
-  <img alt="Animated introduction: I build intelligent products and scalable systems" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=3100&amp;pause=1100&amp;color=7E74F1&amp;center=true&amp;vCenter=true&amp;width=740&amp;height=45&amp;lines=Hey%2C+I%27m+Charan+%F0%9F%91%8B;I+build+intelligent+products.;I+turn+complex+problems+into+clean+software.;From+AI+to+real-time+systems%2C+I+love+building." />
-</a><p><strong>Curious by nature. Thoughtful in design. Serious about building things that work.</strong></p><a href="https://github.com/CHARANSAIAMURU?tab=repositories"><img alt="Explore my projects" src="https://img.shields.io/badge/EXPLORE%20PROJECTS-5B4CF6?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
- 
-<a href="https://github.com/CHARANSAIAMURU/nova-chat-prototype"><img alt="See my AI chat prototype" src="https://img.shields.io/badge/SEE%20NOVA%20CHAT-0F172A?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=67E8F9" /></a>
- 
-<a href="https://github.com/CHARANSAIAMURU"><img alt="Visit my GitHub profile" src="https://img.shields.io/badge/LET'S%20CONNECT-0F172A?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
-
-
-
-<a href="#-a-little-about-me">About</a>  · 
-<a href="#-featured-builds">Featured builds</a>  · 
-<a href="#-choose-your-next-deep-dive">Explore</a>  · 
-<a href="#-my-toolkit">Toolkit</a>  · 
-<a href="#-say-hello">Say hello</a>
-</div>✨ A little about me
-Hey! I'm Charan Sai Amuru 👋
-
-I enjoy working where good software engineering meets useful, intuitive experiences. Some days that means exploring AI and retrieval systems; other days it's designing backend services, building real-time applications, or turning messy data into something reliable.
-
-I care about clear architecture, maintainable code, thoughtful interfaces, and learning by building. This GitHub is a collection of those experiments and engineering projects.
-<table>
-<tr>
-<td width="33%" valign="top"><b>🧠 AI & intelligent systems</b><br/><sub>RAG, federated learning, applied ML</sub></td>
-<td width="33%" valign="top"><b>⚡ Software & real-time</b><br/><sub>APIs, distributed workflows, live experiences</sub></td>
-<td width="33%" valign="top"><b>☁️ Cloud & data</b><br/><sub>Azure-oriented architecture, ETL, SQL, analytics</sub></td>
-</tr>
-</table>🚀 Featured builds
-Real projects, real engineering decisions. Click a preview to explore the code.
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/CHARANSAIAMURU/aegismesh-federated-ai"><img width="100%" alt="AegisMesh dashboard — experiments, metrics and telemetry" src="https://raw.githubusercontent.com/CHARANSAIAMURU/aegismesh-federated-ai/main/docs/dashboard_preview.png" /></a>
-<h3>01 / AegisMesh ⚡</h3>
-<p><b>Trustworthy federated AI lab</b><br/>Research-oriented federated learning with adversarial simulations, robust aggregation, reproducible experiments and an interactive dashboard.</p>
-<p><code>Python</code> <code>FastAPI</code> <code>Machine Learning</code></p>
-<a href="https://github.com/CHARANSAIAMURU/aegismesh-federated-ai"><b>Explore AegisMesh →</b></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/CHARANSAIAMURU/truckiq-fleet-monitor"><img width="100%" alt="TruckIQ fleet tracking application with a live map" src="https://github.com/user-attachments/assets/0bce0484-18b0-49fa-ae2d-9672f0f4d718" /></a>
-<h3>02 / TruckIQ 🚚</h3>
-<p><b>Live fleet tracking experience</b><br/>A full-stack GPS monitoring platform with interactive maps, real-time updates, a REST API and WebSocket events.</p>
-<p><code>React</code> <code>Node.js</code> <code>Socket.IO</code> <code>MongoDB</code></p>
-<a href="https://github.com/CHARANSAIAMURU/truckiq-fleet-monitor"><b>Explore TruckIQ →</b></a>
-</td>
-</tr>
-</table><table>
-<tr>
-<td width="50%" valign="top">
-<h3>03 / Enterprise Data Copilot 🧠</h3>
-<p>Retrieval-augmented enterprise assistant with cited answers, local document indexing and Azure-ready service boundaries.</p>
-<p><code>RAG</code> <code>FastAPI</code> <code>Azure</code></p>
-<a href="https://github.com/CHARANSAIAMURU/enterprise-rag-data-copilot"><b>View source →</b></a>
-</td>
-<td width="50%" valign="top">
-<h3>04 / LinkForge 🔗</h3>
-<p>URL shortener and analytics application with a Go backend, clean architecture and a React/TypeScript frontend.</p>
-<p><code>Go</code> <code>React</code> <code>TypeScript</code></p>
-<a href="https://github.com/CHARANSAIAMURU/linkforge"><b>View source →</b></a>
-</td>
-</tr>
-</table>🧭 Choose your next deep dive
-Tap a section to expand it — explore what interests you most.
-<details>
-<summary><b>🤖 AI, machine learning & intelligent applications</b> — open projects</summary>
-- AegisMesh — Federated AI · Reproducible federated-learning experiments, robustness and telemetry.
-- Enterprise Data Copilot · RAG with grounded retrieval and Azure integration boundaries.
-- Nova Chat Prototype · An AI-style chat application prototype.
-- Adult Census Income Prediction · Applied predictive machine learning.
-</details><details>
-<summary><b>⚙️ APIs, systems design & backend engineering</b> — open projects</summary>
-- NexaFlow · Saga-orchestrated order workflows and compensating actions in ASP.NET Core.
-- TaskForge · Priority-based background job scheduling with Python and FastAPI.
-- BoardWire · Real-time Kanban collaboration with dependency-graph validation.
-- VaultGuard · Identity, JWT authentication, authorization and audit trails.
-</details><details>
-<summary><b>☁️ Cloud data, ETL & analytics</b> — open projects</summary>
-- Azure Data Operations & Migration · Data validation, reconciliation, ETL workflows and Azure architecture.
-- Power BI + ETL + SQL Portfolio · Documented retail and healthcare data workflows.
-- QuantEdge · Real-time trading simulation and portfolio analytics with ASP.NET Core and SignalR.
-</details>🛠️ My toolkit
-<div align="center"><b>Languages & frontend</b>
-
-<img alt="Python" src="https://img.shields.io/badge/Python-0B1220?style=for-the-badge&amp;logo=python&amp;logoColor=FFD43B" />
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0B1220?style=for-the-badge&amp;logo=typescript&amp;logoColor=38BDF8" />
-<img alt="C sharp" src="https://img.shields.io/badge/C%23-0B1220?style=for-the-badge&amp;logo=dotnet&amp;logoColor=BF94FF" />
-<img alt="Go" src="https://img.shields.io/badge/Go-0B1220?style=for-the-badge&amp;logo=go&amp;logoColor=67E8F9" />
-<img alt="React" src="https://img.shields.io/badge/React-0B1220?style=for-the-badge&amp;logo=react&amp;logoColor=67E8F9" />
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-0B1220?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=86EFAC" />
-<br/>
-<b>Backend, cloud & data</b><br/>
-<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-0B1220?style=for-the-badge&amp;logo=fastapi&amp;logoColor=5EEAD4" />
-<img alt="Microsoft Azure" src="https://img.shields.io/badge/Azure-0B1220?style=for-the-badge&amp;logo=microsoftazure&amp;logoColor=60A5FA" />
-<img alt="SQL" src="https://img.shields.io/badge/SQL-0B1220?style=for-the-badge&amp;logo=postgresql&amp;logoColor=93C5FD" />
-<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-0B1220?style=for-the-badge&amp;logo=mongodb&amp;logoColor=86EFAC" />
-<img alt="Docker" src="https://img.shields.io/badge/Docker-0B1220?style=for-the-badge&amp;logo=docker&amp;logoColor=7DD3FC" />
-<img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-0B1220?style=for-the-badge&amp;logo=powerbi&amp;logoColor=FDE047" /></div>
-My approach: Start with the problem. Keep the architecture understandable. Make it reliable. Then make it delightful to use.
-
-💬 Say hello
-Have an interesting idea, a technical question, or just want to explore the code? I'd love for you to take a look around.
 <div align="center">
-<a href="https://github.com/CHARANSAIAMURU?tab=repositories"><img alt="Browse all my repositories" src="https://img.shields.io/badge/BROWSE%20ALL%20REPOSITORIES-5B4CF6?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
- 
-<a href="https://github.com/CHARANSAIAMURU"><img alt="Connect on GitHub" src="https://img.shields.io/badge/CONNECT%20ON%20GITHUB-111827?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 
-<sub>Thanks for stopping by! ✨  ·  Built with curiosity, code and an eye for good design.</sub>
-<img width="100%" alt="Decorative purple and cyan footer wave" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1027,45:5643C8,100:06B6D4&amp;height=95&amp;section=footer" /></div>
+<img src="assets/profile-v2/hero.png" width="100%" alt="Charan Sai Amuru — Software Engineer | AI systems, distributed systems, cloud and data infrastructure" />
+
+<h3>Build reliable systems. Make complex ideas practical.</h3>
+
+<a href="https://aboutcharanamuru.netlify.app/"><img alt="Portfolio" src="assets/profile-v2/portfolio.png" height="30" /></a> <a href="https://www.linkedin.com/in/charansaiamuru/"><img alt="LinkedIn" src="assets/profile-v2/linkedin.png" height="30" /></a> <a href="https://github.com/CHARANSAIAMURU?tab=repositories"><img alt="All repositories" src="assets/profile-v2/repos.png" height="30" /></a>
+
+<p><a href="#selected-work">Selected work</a> · <a href="#engineering-project-index">Engineering projects</a> · <a href="#toolkit">Toolkit</a> · <a href="#engineering-practice">Engineering practice</a></p>
+
+</div>
+
+## About
+
+I am a software engineer with a background in computer information systems and computer science. My portfolio explores how intelligent applications, backend services and infrastructure fit together — from retrieval and machine learning to durable data pipelines, reliability and edge telemetry.
+
+I value clear interfaces, reproducible experiments, meaningful tests and architecture that can be explained. My projects range from full-stack applications to local engineering labs designed to explore production patterns.
+
+| AI & ML systems | Distributed & backend systems | Cloud, data & edge |
+| --- | --- | --- |
+| Grounded retrieval, federated learning, scoring, recommendation | REST APIs, event processing, replication, caching | Recovery, CI, telemetry, Azure-oriented design |
+
+## Selected work
+
+Six projects that represent the breadth of this portfolio. Each links to source and concrete implementation evidence.
+
+| Project | Engineering focus | Explore |
+| --- | --- | --- |
+| **[AegisMesh](https://github.com/CHARANSAIAMURU/aegismesh-federated-ai)** | **Federated AI & robustness** — Reproducible CPU experiments, robust aggregation, adversarial and network-fault simulations, FastAPI dashboard. | [Evidence](https://github.com/CHARANSAIAMURU/aegismesh-federated-ai/blob/main/docs/dashboard_preview.png) |
+| **[LinkForge](https://github.com/CHARANSAIAMURU/linkforge)** | **Go backend & full-stack systems** — Layered Go REST API, Base62 encoding, LRU cache, async click tracking and a React/TypeScript interface. | [Evidence](https://github.com/CHARANSAIAMURU/linkforge/blob/main/README.md) |
+| **[Enterprise Data Copilot](https://github.com/CHARANSAIAMURU/enterprise-rag-data-copilot)** | **Applied AI & retrieval** — Local cited retrieval with FastAPI and TF-IDF; separate Azure OpenAI, AI Search and storage adapters. | [Evidence](https://github.com/CHARANSAIAMURU/enterprise-rag-data-copilot/blob/main/README.md) |
+| **[CDC & Replication](https://github.com/CHARANSAIAMURU/distributed-cdc-replication)** | **Data infrastructure** — SQLite trigger-based CDC, transactional checkpoints and replay; a local replication reference. | [Evidence](https://github.com/CHARANSAIAMURU/distributed-cdc-replication/blob/main/demo/result.json) |
+| **[Financial Fraud Prevention](https://github.com/CHARANSAIAMURU/financial-fraud-prevention-platform)** | **Integrated ML & data systems** — Synthetic payment terminal, durable ledger, trained classifier, evidence report and failover simulation. | [Evidence](https://github.com/CHARANSAIAMURU/financial-fraud-prevention-platform/blob/main/demo/result.json) |
+| **[Autonomous Cloud Management](https://github.com/CHARANSAIAMURU/autonomous-cloud-management)** | **Platform reliability & automation** — Environmental telemetry, durable log replication, anomaly detection, evidence planning and simulated remediation. | [Evidence](https://github.com/CHARANSAIAMURU/autonomous-cloud-management/blob/main/demo/result.json) |
+
+<details>
+<summary><b>More application projects</b></summary>
+
+- [TruckIQ Fleet Monitor](https://github.com/CHARANSAIAMURU/truckiq-fleet-monitor) — GPS tracking with React, Node.js, MongoDB and Socket.IO.
+- [Secure RAG](https://github.com/CHARANSAIAMURU/enterprise-secure-rag) — access-controlled extractive retrieval reference.
+
+</details>
+
+## Engineering project index
+
+**20 runnable reference implementations across six categories.** Each contains source code, a README, captured demo output and automated tests. The projects use synthetic inputs; cloud services, actual Kubernetes clusters, GPU execution and physical devices are not implied.
+
+
+<details>
+<summary><b>AI engineering · 3 projects</b></summary>
+
+| Repository | Implemented behavior | Evidence |
+| --- | --- | --- |
+| [Incident Investigation Agent](https://github.com/CHARANSAIAMURU/autonomous-incident-investigation-agent) | Rule-based incident investigation using structured logs, evidence-backed hypotheses and approval-gated remediation plans. Local reference demo. | [Demo](https://github.com/CHARANSAIAMURU/autonomous-incident-investigation-agent/blob/main/demo/result.json) · [Tests](https://github.com/CHARANSAIAMURU/autonomous-incident-investigation-agent/blob/main/demo/tests.log) |
+| [Secure RAG](https://github.com/CHARANSAIAMURU/enterprise-secure-rag) | Tenant- and role-filtered lexical retrieval with cited extractive answers and access-control tests. Local RAG reference implementation. | [Demo](https://github.com/CHARANSAIAMURU/enterprise-secure-rag/blob/main/demo/result.json) · [Tests](https://github.com/CHARANSAIAMURU/enterprise-secure-rag/blob/main/demo/tests.log) |
+| [LLM Inference Gateway](https://github.com/CHARANSAIAMURU/multi-tenant-llm-inference-gateway) | Multi-tenant inference gateway prototype with key-based tenant lookup, quotas and concurrent mock inference workers. | [Demo](https://github.com/CHARANSAIAMURU/multi-tenant-llm-inference-gateway/blob/main/demo/result.json) · [Tests](https://github.com/CHARANSAIAMURU/multi-tenant-llm-inference-gateway/blob/main/demo/tests.log) |
+
+</details>
+
+<details>
+<summary><b>Data engineering · 3 projects</b></summary>
+
+| Repository | Implemented behavior | Evidence |
+| --- | --- | --- |
+| [Transaction Processing](https://github.com/CHARANSAIAMURU/real-time-transaction-processing) | Local transaction ingestion with SQLite durability, idempotent event handling, duplicate rejection and dead-letter processing. | [Demo](https://github.com/CHARANSAIAMURU/real-time-transaction-processing/blob/main/demo/result.json) · [Tests](https://github.com/CHARANSAIAMURU/real-time-transaction-processing/blob/main/demo/tests.log) |
+| [CDC & Replication](https://github.com/CHARANSAIAMURU/distributed-cdc-replication) | SQLite-based change data capture and replication reference with trigger-generated change logs, transactional checkpoints and replay. | [Demo](https://github.com/CHARANSAIAMURU/distributed-cdc-replication/blob/main/demo/result.json) · [Tests](https://github.com/CHARANSAIAMURU/distributed-cdc-replication/blob/main/demo/tests.log) |
+| [Transactional Lakehouse](https://github.com/CHARANSAIAMURU/transactional-data-lakehouse) | Local lakehouse design prototype with atomic JSON snapshots, versioned time travel and stale-write conflict rejection. | [Demo](https://github.com/CHARANSAIAMURU/transactional-data-lakehouse/blob/main/demo/result.json) · [Tests](https://github.com/CHARANSAIAMURU/transactional-data-lakehouse/blob/main/demo/tests.log) |
+
+</details>
+
+<details>
+<summary><b>ML engineering · 3 projects</b></summary>
+
+| Repository | Implemented behavior | Evidence |
+| --- | --- | --- |
+| [Fraud Detection Engine](https://github.com/CHARANSAIAMURU/real-time-fraud-detection) | Logistic regression trained from scratch on synthetic transactions, with held-out evaluation, model persistence and fraud scoring. | [Demo](https://github.com/CHARANSAIAMURU/real-time-fraud-detection/blob/main/demo/result.json) · [Tests](https://github.com/CHARANSAIAMURU/real-time-fraud-detection/blob/main/demo/tests.log) |
+| [Distributed Training Lab](https://github.com/CHARANSAIAMURU/distributed-ml-training-platform) | CPU-based training reference with threaded gradient aggregation, single-worker weight parity checks and local inference. | [Demo](https://github.com/CHARANSAIAMURU/distributed-ml-training-platform/blob/main/demo/result.json) · [Tests](https://github.com/CHARANSAIAMURU/distributed-ml-training-platform/blob/main/demo/tests.log) |
+| [Recommendation Engine](https://github.com/CHARANSAIAMURU/real-time-recommendation-engine) | Local collaborative filtering engine with user-neighbor similarity, ranked unseen items and immediate interaction feedback. | [Demo](https://github.com/CHARANSAIAMURU/real-time-recommendation-engine/blob/main/demo/result.json) · [Tests](https://github.com/CHARANSAIAMURU/real-time-recommendation-engine/blob/main/demo/tests.log) |
+
+</details>
+
+<details>
+<summary><b>DevOps &amp; reliability · 3 projects</b></summary>
+
+| Repository | Implemented behavior | Evidence |
+| --- | --- | --- |
+| [Self-Healing Controller](https://github.com/CHARANSAIAMURU/self-healing-kubernetes-platform) | Kubernetes-inspired controller simulation with desired-state reconciliation, unhealthy replica replacement and tenant quotas. | [Demo](https://github.com/CHARANSAIAMURU/self-healing-kubernetes-platform/blob/main/demo/result.json) · [Tests](https://github.com/CHARANSAIAMURU/self-healing-kubernetes-platform/blob/main/demo/tests.log) |
+| [Internal Developer Platform](https://github.com/CHARANSAIAMURU/internal-developer-platform) | Developer provisioning prototype with validated service requests, idempotent Kubernetes Deployment manifest generation and resource bounds. | [Demo](https://github.com/CHARANSAIAMURU/internal-developer-platform/blob/main/demo/result.json) · [Tests](https://github.com/CHARANSAIAMURU/internal-developer-platform/blob/main/demo/tests.log) |
+| [Multi-Region Recovery](https://github.com/CHARANSAIAMURU/multi-region-disaster-recovery) | Two-region recovery simulation with replication checkpoints, approval-gated failover and observable unreplicated writes. | [Demo](https://github.com/CHARANSAIAMURU/multi-region-disaster-recovery/blob/main/demo/result.json) · [Tests](https://github.com/CHARANSAIAMURU/multi-region-disaster-recovery/blob/main/demo/tests.log) |
+
+</details>
+
+<details>
+<summary><b>Embedded &amp; edge systems · 3 projects</b></summary>
+
+| Repository | Implemented behavior | Evidence |
+| --- | --- | --- |
+| [ECU Diagnostics Test Bench](https://github.com/CHARANSAIAMURU/automotive-ecu-diagnostics) | Host-compiled C11 diagnostics test bench for CAN-like frame validation and corrupted payload detection; no physical ECU required. | [Demo](https://github.com/CHARANSAIAMURU/automotive-ecu-diagnostics/blob/main/demo/result.json) · [Tests](https://github.com/CHARANSAIAMURU/automotive-ecu-diagnostics/blob/main/demo/tests.log) |
+| [Secure Firmware Updates](https://github.com/CHARANSAIAMURU/secure-firmware-update-platform) | Firmware rollout simulation using Ed25519 signature verification, version checks and rollback after simulated boot failure. | [Demo](https://github.com/CHARANSAIAMURU/secure-firmware-update-platform/blob/main/demo/result.json) · [Tests](https://github.com/CHARANSAIAMURU/secure-firmware-update-platform/blob/main/demo/tests.log) |
+| [Industrial Maintenance](https://github.com/CHARANSAIAMURU/industrial-predictive-maintenance) | Compiled C sensor threshold logic and statistical anomaly scoring for simulated industrial equipment monitoring. | [Demo](https://github.com/CHARANSAIAMURU/industrial-predictive-maintenance/blob/main/demo/result.json) · [Tests](https://github.com/CHARANSAIAMURU/industrial-predictive-maintenance/blob/main/demo/tests.log) |
+
+</details>
+
+<details>
+<summary><b>Integrated engineering systems · 5 projects</b></summary>
+
+| Repository | Implemented behavior | Evidence |
+| --- | --- | --- |
+| [Intelligent Automotive Fleet](https://github.com/CHARANSAIAMURU/intelligent-automotive-fleet) | Integrated fleet reference combining C telemetry, durable replication, anomaly scoring, permission-filtered manuals and simulated signed OTA rollout. | [Demo](https://github.com/CHARANSAIAMURU/intelligent-automotive-fleet/blob/main/demo/result.json) · [Tests](https://github.com/CHARANSAIAMURU/intelligent-automotive-fleet/blob/main/demo/tests.log) |
+| [Financial Fraud Prevention](https://github.com/CHARANSAIAMURU/financial-fraud-prevention-platform) | End-to-end synthetic fraud lab combining C terminal simulation, durable transaction ledger, trained classifier, evidence report and failover. | [Demo](https://github.com/CHARANSAIAMURU/financial-fraud-prevention-platform/blob/main/demo/result.json) · [Tests](https://github.com/CHARANSAIAMURU/financial-fraud-prevention-platform/blob/main/demo/tests.log) |
+| [Autonomous Smart Warehouse](https://github.com/CHARANSAIAMURU/autonomous-smart-warehouse) | Warehouse reference with C motor safety logic, inventory snapshots, route search, demand baseline and simulated service recovery. | [Demo](https://github.com/CHARANSAIAMURU/autonomous-smart-warehouse/blob/main/demo/result.json) · [Tests](https://github.com/CHARANSAIAMURU/autonomous-smart-warehouse/blob/main/demo/tests.log) |
+| [Healthcare Equipment Infrastructure](https://github.com/CHARANSAIAMURU/intelligent-healthcare-equipment) | Nonclinical equipment monitoring demo with C telemetry, snapshots, anomaly detection, permission-filtered manuals and simulated failover. | [Demo](https://github.com/CHARANSAIAMURU/intelligent-healthcare-equipment/blob/main/demo/result.json) · [Tests](https://github.com/CHARANSAIAMURU/intelligent-healthcare-equipment/blob/main/demo/tests.log) |
+| [Autonomous Cloud Management](https://github.com/CHARANSAIAMURU/autonomous-cloud-management) | Cloud operations reference with C environmental telemetry, durable log replication, anomaly detection, evidence planning and simulated repair. | [Demo](https://github.com/CHARANSAIAMURU/autonomous-cloud-management/blob/main/demo/result.json) · [Tests](https://github.com/CHARANSAIAMURU/autonomous-cloud-management/blob/main/demo/tests.log) |
+
+</details>
+
+## Toolkit
+
+**Languages & application development**
+
+<img alt="Python" src="assets/profile-v2/python.png" height="30" /> <img alt="Go" src="assets/profile-v2/go.png" height="30" /> <img alt="C# / .NET" src="assets/profile-v2/dotnet.png" height="30" /> <img alt="C" src="assets/profile-v2/c.png" height="30" /> <img alt="TypeScript" src="assets/profile-v2/ts.png" height="30" /> <img alt="SQL" src="assets/profile-v2/sql.png" height="30" />
+
+**Backend, frontend & developer workflows**
+
+<img alt="FastAPI" src="assets/profile-v2/fastapi.png" height="30" /> <img alt="React" src="assets/profile-v2/react.png" height="30" /> <img alt="Node.js" src="assets/profile-v2/node.png" height="30" /> <img alt="Docker" src="assets/profile-v2/docker.png" height="30" /> <img alt="GitHub Actions" src="assets/profile-v2/github.png" height="30" />
+
+**Cloud and infrastructure learning**
+
+ <img alt="Azure" src="assets/profile-v2/azure.png" height="30" /> — Azure integration boundaries, cloud architecture, Kubernetes and Terraform design paths.
+
+The badges represent languages and tools explored in my portfolio, not a claim of production certification or deployment.
+
+## Engineering practice
+
+| Design | Implementation | Verification |
+| --- | --- | --- |
+| Define requirements, interfaces and failure modes. | Build the smallest end-to-end workflow that demonstrates the behavior. | Capture outputs, test error paths and document limitations. |
+
+**Current focus:** deeper distributed systems, AI infrastructure, data streaming and cloud-native reliability.
+
+---
+
+<div align="center">
+
+<strong>Explore the code, run the demos, and inspect the trade-offs.</strong>
+
+<p><a href="https://github.com/CHARANSAIAMURU?tab=repositories">All repositories</a> · <a href="https://aboutcharanamuru.netlify.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/charansaiamuru/">LinkedIn</a></p>
+
+</div>
