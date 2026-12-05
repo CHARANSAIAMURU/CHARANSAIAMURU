@@ -21,7 +21,6 @@ Build reliable systems. Turn complex ideas into practical software.
 <p>
   <img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=yellow" />
   <img src="https://img.shields.io/badge/Go-111827?style=flat-square&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/C#-111827?style=flat-square&logo=go&logoColor=white" />
   <img src="https://img.shields.io/badge/C%2FC%2B%2B-111827?style=flat-square&logo=c&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Azure-111827?style=flat-square&logo=microsoftazure&logoColor=white" />
@@ -154,7 +153,7 @@ Integrated engineering system combining telemetry, anomaly detection, replicatio
 ## Toolkit
 
 **Languages**  
-Python • Go • C • C++ • JavaScript • TypeScript • SQL
+Python • Go • C • C++ • JavaScript • TypeScript • SQL  • C#
 
 **Frameworks & Backend**  
 FastAPI • Flask • React • Node.js • REST APIs
